@@ -66,11 +66,11 @@
     }
   },
   "watch:S8": {
-    "last_checked_at": "2026-11-23T14:53:00Z",
+    "last_checked_at": "2026-11-30T15:42:23Z",
     "fingerprint": "cff45bc1e48eec4ef3a933629c296f9e56c3bae51f26879a68be355e4a69028b",
     "text_chars": 2135,
     "final_url": "https://dealroom.co/reports/defence-security-and-resilience-in-europe-2026",
-    "last_success_at": "2026-11-23T14:53:01Z",
+    "last_success_at": "2026-11-30T15:42:24Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -112,13 +112,13 @@
     "last_error": "TimeoutError: The read operation timed out"
   },
   "watch:S13": {
-    "last_checked_at": "2026-11-29T13:31:12Z",
+    "last_checked_at": "2026-11-30T15:42:24Z",
     "fingerprint": "500790d119fbe442d38160fd66d8140ba308f8815ed1c485da36ca9dc32d40eb",
     "text_chars": 11746,
     "final_url": "https://kpmg.com/xx/en/media/press-releases/2026/07/vc-investment-already-at-five-year-high-of-billions.html",
-    "etag": "W/\"2fd17-6616984176abb-gzip\"",
-    "last_modified": "Sun, 29 Nov 2026 12:34:35 GMT",
-    "last_success_at": "2026-11-29T13:31:12Z",
+    "etag": "W/\"2fd17-6618041aa43ed-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 15:42:25 GMT",
+    "last_success_at": "2026-11-30T15:42:25Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -126,13 +126,13 @@
     }
   },
   "watch:S14": {
-    "last_checked_at": "2026-11-29T13:31:12Z",
+    "last_checked_at": "2026-11-30T15:42:25Z",
     "fingerprint": "b988e20fd5f8d2bb624c24e3a5048211f74aa291328ca8a4fcd1a2a5e5e02a75",
     "text_chars": 12480,
     "final_url": "https://kpmg.com/cy/en/insights/2026/09/pulse-of-fintech.html",
-    "etag": "\"38128-6615ff1f4d144-gzip\"",
-    "last_modified": "Sun, 29 Nov 2026 01:09:29 GMT",
-    "last_success_at": "2026-11-29T13:31:12Z",
+    "etag": "\"38128-6617ef5aa8abe-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 14:09:35 GMT",
+    "last_success_at": "2026-11-30T15:42:26Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -169,11 +169,11 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "watch:S18": {
-    "last_checked_at": "2026-11-23T14:53:01Z",
+    "last_checked_at": "2026-11-30T15:42:26Z",
     "fingerprint": "da382c04398a20e2b935df2efba0c80e0e0cc67b727fd274264173dd402ccf14",
     "text_chars": 2472,
     "final_url": "https://dealroom.co/reports/the-european-deep-tech-report-2026",
-    "last_success_at": "2026-11-23T14:53:03Z",
+    "last_success_at": "2026-11-30T15:42:26Z",
     "last_error": null,
     "last_result": {
       "changed": false,
