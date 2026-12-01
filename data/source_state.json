@@ -1,22 +1,22 @@
 {
   "signal:EUROSTAT-JVS-DE": {
-    "last_checked_at": "2026-11-24T14:57:54Z",
+    "last_checked_at": "2026-12-01T22:48:14Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_r21?lang=EN&geo=DE&freq=Q&indic_em=JVR&sizeclas=TOTAL&s_adj=NSA&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:57:56Z",
+    "last_success_at": "2026-12-01T22:48:14Z",
     "last_error": null,
     "last_result": {
       "rows": 124,
-      "new": 31
+      "new": 0
     }
   },
   "signal:EUROSTAT-JVS-EU": {
-    "last_checked_at": "2026-11-24T14:57:56Z",
+    "last_checked_at": "2026-12-01T22:48:14Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_r21?lang=EN&geo=EU27_2020&freq=Q&indic_em=JVR&sizeclas=TOTAL&s_adj=NSA&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:57:57Z",
+    "last_success_at": "2026-12-01T22:48:15Z",
     "last_error": null,
     "last_result": {
       "rows": 93,
-      "new": 28
+      "new": 0
     }
   },
   "watch:S1": {
@@ -40,11 +40,11 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "watch:S6": {
-    "last_checked_at": "2026-11-24T14:57:57Z",
+    "last_checked_at": "2026-12-01T22:48:15Z",
     "fingerprint": "e9b89bfb94c2080a27ee5e31fe22a7843a7b3c2fdc2c5373c7cb9b220ba0fdd4",
     "text_chars": 4159,
     "final_url": "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/",
-    "last_success_at": "2026-11-24T14:57:57Z",
+    "last_success_at": "2026-12-01T22:48:15Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -112,13 +112,13 @@
     "last_error": "TimeoutError: The read operation timed out"
   },
   "watch:S13": {
-    "last_checked_at": "2026-11-30T15:42:24Z",
+    "last_checked_at": "2026-12-01T22:48:15Z",
     "fingerprint": "500790d119fbe442d38160fd66d8140ba308f8815ed1c485da36ca9dc32d40eb",
     "text_chars": 11746,
     "final_url": "https://kpmg.com/xx/en/media/press-releases/2026/07/vc-investment-already-at-five-year-high-of-billions.html",
-    "etag": "W/\"2fd17-6618041aa43ed-gzip\"",
-    "last_modified": "Mon, 30 Nov 2026 15:42:25 GMT",
-    "last_success_at": "2026-11-30T15:42:25Z",
+    "etag": "\"2fd17-66199f5692840-gzip\"",
+    "last_modified": "Tue, 01 Dec 2026 22:22:15 GMT",
+    "last_success_at": "2026-12-01T22:48:15Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -126,13 +126,13 @@
     }
   },
   "watch:S14": {
-    "last_checked_at": "2026-11-30T15:42:25Z",
+    "last_checked_at": "2026-12-01T22:48:15Z",
     "fingerprint": "b988e20fd5f8d2bb624c24e3a5048211f74aa291328ca8a4fcd1a2a5e5e02a75",
     "text_chars": 12480,
     "final_url": "https://kpmg.com/cy/en/insights/2026/09/pulse-of-fintech.html",
-    "etag": "\"38128-6617ef5aa8abe-gzip\"",
-    "last_modified": "Mon, 30 Nov 2026 14:09:35 GMT",
-    "last_success_at": "2026-11-30T15:42:26Z",
+    "etag": "W/\"38128-6619a52c3938a-gzip\"",
+    "last_modified": "Tue, 01 Dec 2026 22:48:21 GMT",
+    "last_success_at": "2026-12-01T22:48:21Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -189,13 +189,13 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "watch:S21": {
-    "last_checked_at": "2026-11-24T14:58:01Z",
+    "last_checked_at": "2026-12-01T22:48:21Z",
     "fingerprint": "c2b3909b2e6e1d25c3064363a7f7799049b9d0628860b936a8418baa347f6af5",
     "text_chars": 33886,
     "final_url": "https://www.sipri.org/publications/2025/sipri-fact-sheets/trends-world-military-expenditure-2024",
-    "etag": "\"1795528102-gzip\"",
-    "last_modified": "Tue, 24 Nov 2026 13:48:22 GMT",
-    "last_success_at": "2026-11-24T14:58:02Z",
+    "etag": "\"1796144528-gzip\"",
+    "last_modified": "Tue, 01 Dec 2026 17:02:08 GMT",
+    "last_success_at": "2026-12-01T22:48:22Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -219,11 +219,11 @@
     }
   },
   "watch:S24": {
-    "last_checked_at": "2026-11-24T14:58:02Z",
+    "last_checked_at": "2026-12-01T22:48:22Z",
     "fingerprint": "daea9609a7a1e1419f5f8849855e56b116b485992f40eb720a88475c54c4d9c9",
     "text_chars": 3148,
     "final_url": "https://www.semiconductors.org/global-semiconductor-sales-increase-6-4-month-to-month-in-july/",
-    "last_success_at": "2026-11-24T14:58:02Z",
+    "last_success_at": "2026-12-01T22:48:22Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -235,11 +235,11 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "discover:D2-SIPRI-milex": {
-    "last_checked_at": "2026-11-24T14:58:02Z",
+    "last_checked_at": "2026-12-01T22:48:22Z",
     "final_url": "https://www.sipri.org/databases/milex",
-    "etag": "\"1795524334-gzip\"",
-    "last_modified": "Tue, 24 Nov 2026 12:45:34 GMT",
-    "last_success_at": "2026-11-24T14:58:04Z",
+    "etag": "\"1796042761-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 12:46:01 GMT",
+    "last_success_at": "2026-12-01T22:48:24Z",
     "last_error": null,
     "last_result": {
       "found": 8,
@@ -263,9 +263,9 @@
     }
   },
   "signal:EUROSTAT-LCI-DE": {
-    "last_checked_at": "2026-11-24T14:58:04Z",
+    "last_checked_at": "2026-12-01T22:48:24Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=DE&freq=Q&unit=PCH_SM&lcstruct=D1_D4_MD5&s_adj=CA&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:58:05Z",
+    "last_success_at": "2026-12-01T22:48:25Z",
     "last_error": null,
     "last_result": {
       "rows": 78,
@@ -273,19 +273,19 @@
     }
   },
   "signal:EUROSTAT-LCI-EU": {
-    "last_checked_at": "2026-11-24T14:58:05Z",
+    "last_checked_at": "2026-12-01T22:48:25Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=EU27_2020&freq=Q&unit=PCH_SM&lcstruct=D1_D4_MD5&s_adj=CA&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:58:07Z",
+    "last_success_at": "2026-12-01T22:48:25Z",
     "last_error": null,
     "last_result": {
       "rows": 79,
-      "new": 4
+      "new": 0
     }
   },
   "signal:EUROSTAT-OJA-ICT-DE": {
-    "last_checked_at": "2026-11-24T14:58:07Z",
+    "last_checked_at": "2026-12-01T22:48:25Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sk_oja2?lang=EN&geo=DE&freq=Q&unit=PC&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:58:07Z",
+    "last_success_at": "2026-12-01T22:48:26Z",
     "last_error": null,
     "last_result": {
       "rows": 28,
@@ -293,9 +293,9 @@
     }
   },
   "signal:EUROSTAT-OJA-ICT-EU": {
-    "last_checked_at": "2026-11-24T14:58:07Z",
+    "last_checked_at": "2026-12-01T22:48:26Z",
     "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sk_oja2?lang=EN&geo=EU27_2020&freq=Q&unit=PC&lastTimePeriod=4",
-    "last_success_at": "2026-11-24T14:58:07Z",
+    "last_success_at": "2026-12-01T22:48:26Z",
     "last_error": null,
     "last_result": {
       "rows": 28,
