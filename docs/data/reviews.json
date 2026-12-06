@@ -138,5 +138,19 @@
     "created_at": "2026-11-04T12:15:47Z",
     "resolved_at": null,
     "resolution_note": null
+  },
+  {
+    "id": "rv_7140fcd99b9e61464a05877d",
+    "source_id": "discover:D4-SIA-market",
+    "kind": "new_report",
+    "title": "Global Semiconductor Sales Increase 5.9% Month-to-Month in October",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
+    "status": "pending",
+    "details": {
+      "discovery_id": "disc_4324ae5e79c2ebabc7d77c1e"
+    },
+    "created_at": "2026-12-06T13:40:14Z",
+    "resolved_at": null,
+    "resolution_note": null
   }
 ]
