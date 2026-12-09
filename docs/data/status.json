@@ -1,6 +1,6 @@
 {
   "mode": "zero-cost static live",
-  "generated_at": "2026-12-08T15:39:52Z",
+  "generated_at": "2026-12-09T18:00:19Z",
   "evidence_updated_at": "2026-09-05",
   "version": "4.1",
   "source_count": 34,
@@ -10,20 +10,20 @@
   "pending_review": 10,
   "new_discovered_items": 3,
   "last_run": {
-    "completed_at": "2026-12-08T15:39:52Z",
+    "completed_at": "2026-12-09T18:00:19Z",
     "errors": [],
-    "run_id": "run_029a427b8e674ec1aa0c3742",
-    "started_at": "2026-12-08T15:39:50Z",
+    "run_id": "run_6bc849f4b654d206d35cdae5",
+    "started_at": "2026-12-09T18:00:05Z",
     "status": "success",
     "summary": {
       "changed_pages": 0,
-      "checked": 2,
+      "checked": 13,
       "failed": 0,
       "manual_skipped": 13,
       "new_discoveries": 0,
       "new_observations": 0,
-      "skipped": 19,
-      "success": 2
+      "skipped": 8,
+      "success": 13
     }
   },
   "failed_sources": [],
