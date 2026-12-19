@@ -152,5 +152,37 @@
     "created_at": "2026-12-06T13:40:14Z",
     "resolved_at": null,
     "resolution_note": null
+  },
+  {
+    "id": "rv_ce23f706b4fa33c67d0ea27b",
+    "source_id": "watch:S13",
+    "kind": "report_changed",
+    "title": "KPMG — Venture Pulse Q2 2026",
+    "url": "https://kpmg.com/xx/en/media/press-releases/2026/07/vc-investment-already-at-five-year-high-of-billions.html",
+    "status": "pending",
+    "details": {
+      "old_fingerprint": "500790d119fbe442d38160fd66d8140ba308f8815ed1c485da36ca9dc32d40eb",
+      "new_fingerprint": "582d4b8b88f4acaa809080f43d9e7f7f325cbc6a4617972af9ec3d5dc8ae3368",
+      "text_chars": 11752
+    },
+    "created_at": "2026-12-19T10:08:48Z",
+    "resolved_at": null,
+    "resolution_note": null
+  },
+  {
+    "id": "rv_c677c5d6967a809e6e113ef8",
+    "source_id": "watch:S14",
+    "kind": "report_changed",
+    "title": "KPMG — Pulse of Fintech H1 2026",
+    "url": "https://kpmg.com/cy/en/insights/2026/09/pulse-of-fintech.html",
+    "status": "pending",
+    "details": {
+      "old_fingerprint": "b988e20fd5f8d2bb624c24e3a5048211f74aa291328ca8a4fcd1a2a5e5e02a75",
+      "new_fingerprint": "a0aea4ff7793652bb9ae3d896c1b83c361c75cca14fb9595ab22c897b60af61e",
+      "text_chars": 12486
+    },
+    "created_at": "2026-12-19T10:08:48Z",
+    "resolved_at": null,
+    "resolution_note": null
   }
 ]
