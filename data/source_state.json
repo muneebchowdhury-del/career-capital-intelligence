@@ -252,9 +252,9 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "discover:D4-SIA-market": {
-    "last_checked_at": "2026-12-19T10:08:48Z",
+    "last_checked_at": "2026-12-22T11:45:14Z",
     "final_url": "https://www.semiconductors.org/news-events/latest-news/",
-    "last_success_at": "2026-12-19T10:08:48Z",
+    "last_success_at": "2026-12-22T11:45:14Z",
     "last_error": null,
     "last_result": {
       "found": 3,
