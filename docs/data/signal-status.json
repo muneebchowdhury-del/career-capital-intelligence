@@ -1,7 +1,7 @@
 {
   "observation_count": 1370,
   "current_observation_count": 1133,
-  "last_run_at": "2026-12-23T11:37:45Z",
+  "last_run_at": "2026-12-24T11:40:30Z",
   "last_run_status": "success",
   "last_collector": "LIVE-EUROSTAT-LCI",
   "labor_sector_count": 31,
