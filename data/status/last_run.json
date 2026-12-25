@@ -1,16 +1,16 @@
 {
-  "run_id": "run_09f2719250c46e14c01629a1",
-  "started_at": "2026-12-24T11:40:21Z",
-  "completed_at": "2026-12-24T11:40:30Z",
+  "run_id": "run_561e558a2f63b1723fbee66e",
+  "started_at": "2026-12-25T11:37:56Z",
+  "completed_at": "2026-12-25T11:37:56Z",
   "status": "success",
   "summary": {
-    "checked": 12,
-    "success": 12,
+    "checked": 0,
+    "success": 0,
     "failed": 0,
     "new_observations": 0,
-    "changed_pages": 1,
+    "changed_pages": 0,
     "new_discoveries": 0,
-    "skipped": 9,
+    "skipped": 21,
     "manual_skipped": 13
   },
   "errors": []
