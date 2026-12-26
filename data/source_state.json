@@ -112,13 +112,13 @@
     "last_error": "TimeoutError: The read operation timed out"
   },
   "watch:S13": {
-    "last_checked_at": "2026-12-24T11:40:22Z",
+    "last_checked_at": "2026-12-26T11:04:14Z",
     "fingerprint": "582d4b8b88f4acaa809080f43d9e7f7f325cbc6a4617972af9ec3d5dc8ae3368",
     "text_chars": 11752,
     "final_url": "https://kpmg.com/xx/en/media/press-releases/2026/07/vc-investment-already-at-five-year-high-of-billions.html",
-    "etag": "W/\"2e3b9-6635da96c7bcc-gzip\"",
-    "last_modified": "Thu, 24 Dec 2026 09:16:25 GMT",
-    "last_success_at": "2026-12-24T11:40:23Z",
+    "etag": "W/\"2e3b9-6638624f0e675-gzip\"",
+    "last_modified": "Sat, 26 Dec 2026 09:34:16 GMT",
+    "last_success_at": "2026-12-26T11:04:14Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -126,13 +126,13 @@
     }
   },
   "watch:S14": {
-    "last_checked_at": "2026-12-24T11:40:23Z",
+    "last_checked_at": "2026-12-26T11:04:14Z",
     "fingerprint": "a0aea4ff7793652bb9ae3d896c1b83c361c75cca14fb9595ab22c897b60af61e",
     "text_chars": 12486,
     "final_url": "https://kpmg.com/cy/en/insights/2026/09/pulse-of-fintech.html",
-    "etag": "W/\"384ac-6635e44f300aa-gzip\"",
-    "last_modified": "Thu, 24 Dec 2026 09:59:55 GMT",
-    "last_success_at": "2026-12-24T11:40:23Z",
+    "etag": "\"384ac-66383dcb8268b-gzip\"",
+    "last_modified": "Sat, 26 Dec 2026 06:50:55 GMT",
+    "last_success_at": "2026-12-26T11:04:14Z",
     "last_error": null,
     "last_result": {
       "changed": false,
@@ -252,9 +252,9 @@
     "last_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "discover:D4-SIA-market": {
-    "last_checked_at": "2026-12-22T11:45:14Z",
+    "last_checked_at": "2026-12-26T11:04:14Z",
     "final_url": "https://www.semiconductors.org/news-events/latest-news/",
-    "last_success_at": "2026-12-22T11:45:14Z",
+    "last_success_at": "2026-12-26T11:04:15Z",
     "last_error": null,
     "last_result": {
       "found": 3,
