@@ -1,6 +1,6 @@
 {
   "mode": "zero-cost static live",
-  "generated_at": "2026-12-27T11:14:48Z",
+  "generated_at": "2026-12-28T13:21:21Z",
   "evidence_updated_at": "2026-09-05",
   "version": "4.1",
   "source_count": 34,
@@ -10,10 +10,10 @@
   "pending_review": 12,
   "new_discovered_items": 3,
   "last_run": {
-    "completed_at": "2026-12-27T11:14:47Z",
+    "completed_at": "2026-12-28T13:21:20Z",
     "errors": [],
-    "run_id": "run_fffdd5ced220d000e209ef13",
-    "started_at": "2026-12-27T11:14:47Z",
+    "run_id": "run_7d64ae8da2b9846b622a3938",
+    "started_at": "2026-12-28T13:21:17Z",
     "status": "success",
     "summary": {
       "changed_pages": 0,
